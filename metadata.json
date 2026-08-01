@@ -1,0 +1,6 @@
+{
+  "name": "LimitVerse",
+  "description": "概率极限理论可视化实验室：大数定律、中心极限定理、随机收敛与马尔可夫链行为交互式仿真平台",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
